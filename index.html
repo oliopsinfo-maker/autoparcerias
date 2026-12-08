@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Brand name: change this title only. The header copies it. -->
+  <title>AutoParcerias</title>
+  <meta name="description" content="AutoParcerias introduces mid-size companies in Portugal and Spain to vetted AI automation agencies. The introduction is free for the company.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f3f0ea">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23163832'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main"><span class="t-en" lang="en">Skip to content</span><span class="t-pt" lang="pt">Saltar para o conteúdo</span></a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" id="logo" href="#top"></a>
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <input type="radio" name="lang" id="lang-en" value="en" checked>
+        <label for="lang-en">EN<span class="vh"> — English</span></label>
+        <input type="radio" name="lang" id="lang-pt" value="pt">
+        <label for="lang-pt">PT<span class="vh"> — Português</span></label>
+      </div>
+      <script>
+        (function () {
+          var brand = document.title.trim();
+          var logo = document.getElementById("logo");
+          if (logo) logo.textContent = brand;
+
+          var en = document.getElementById("lang-en");
+          var pt = document.getElementById("lang-pt");
+          var desc = document.querySelector('meta[name="description"]');
+          var copy = {
+            en: "AutoParcerias introduces mid-size companies in Portugal and Spain to vetted AI automation agencies. The introduction is free for the company.",
+            pt: "A AutoParcerias apresenta empresas de média dimensão em Portugal e Espanha a agências de automação com IA avaliadas. A apresentação é gratuita para a empresa."
+          };
+
+          function apply(persist) {
+            var lang = pt.checked ? "pt" : "en";
+            document.documentElement.lang = lang;
+            if (desc) desc.setAttribute("content", copy[lang]);
+            if (persist) {
+              try { localStorage.setItem("site-lang", lang); } catch (err) {}
+            }
+          }
+
+          try {
+            if (localStorage.getItem("site-lang") === "pt") pt.checked = true;
+          } catch (err) {}
+
+          apply(false);
+          en.addEventListener("change", function () { apply(true); });
+          pt.addEventListener("change", function () { apply(true); });
+        })();
+      </script>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div class="wrap">
+        <p class="kicker"><span class="t-en" lang="en">Independent introductions · Portugal</span><span class="t-pt" lang="pt">Apresentações independentes · Portugal</span></p>
+        <h1><span class="t-en" lang="en">The right AI automation partner, introduced.</span><span class="t-pt" lang="pt">O parceiro certo de automação com IA, apresentado.</span></h1>
+        <p class="lede"><span class="t-en" lang="en">I connect mid-size companies in Portugal and Spain with vetted AI automation agencies. You describe the process. I summarise the need and make the introduction. There is nothing for you to search or compare.</span><span class="t-pt" lang="pt">Ligo empresas de média dimensão em Portugal e Espanha a agências de automação com IA que já avaliei. Descreves o processo. Eu resumo a necessidade e faço a apresentação. Não tens de procurar nem de comparar.</span></p>
+        <p class="cta-row">
+          <a class="btn" href="mailto:oliops.info@gmail.com"><span class="t-en" lang="en">Get in touch</span><span class="t-pt" lang="pt">Entrar em contacto</span></a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="how-title"><span class="t-en" lang="en">How it works</span><span class="t-pt" lang="pt">Como funciona</span></h2>
+          <p><span class="t-en" lang="en">Three steps. The introduction is free.</span><span class="t-pt" lang="pt">Três passos. A apresentação é gratuita.</span></p>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3><span class="t-en" lang="en">Tell me about your process</span><span class="t-pt" lang="pt">Conta-me o teu processo</span></h3>
+            <p><span class="t-en" lang="en">How it runs today, where time goes, and what a useful result looks like.</span><span class="t-pt" lang="pt">Como funciona hoje, onde se perde tempo e o que seria um resultado útil.</span></p>
+          </li>
+          <li>
+            <h3><span class="t-en" lang="en">I match you with a vetted partner</span><span class="t-pt" lang="pt">Proponho-te um parceiro avaliado</span></h3>
+            <p><span class="t-en" lang="en">One AI automation agency suited to the work, from providers I have already reviewed.</span><span class="t-pt" lang="pt">Uma agência de automação com IA adequada ao trabalho, entre prestadores que já avaliei.</span></p>
+          </li>
+          <li>
+            <h3><span class="t-en" lang="en">Start with a free intro call</span><span class="t-pt" lang="pt">Começa com uma chamada inicial gratuita</span></h3>
+            <p><span class="t-en" lang="en">You meet the provider, ask your questions, and decide whether to continue. No obligation.</span><span class="t-pt" lang="pt">Conheces o prestador, fazes as tuas perguntas e decides se queres continuar. Sem compromisso.</span></p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="who" aria-labelledby="who-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="who-title"><span class="t-en" lang="en">Who it’s for</span><span class="t-pt" lang="pt">Para quem é</span></h2>
+          <p><span class="t-en" lang="en">Mid-size companies, mainly in Portugal and Spain.</span><span class="t-pt" lang="pt">Empresas de média dimensão, sobretudo em Portugal e Espanha.</span></p>
+        </div>
+        <div class="split">
+          <div>
+            <h3><span class="t-en" lang="en">Sectors</span><span class="t-pt" lang="pt">Setores</span></h3>
+            <ul class="plain">
+              <li><span class="t-en" lang="en">Logistics</span><span class="t-pt" lang="pt">Logística</span></li>
+              <li><span class="t-en" lang="en">E-commerce</span><span class="t-pt" lang="pt">Comércio eletrónico</span></li>
+              <li><span class="t-en" lang="en">Manufacturing</span><span class="t-pt" lang="pt">Indústria</span></li>
+              <li><span class="t-en" lang="en">Professional services</span><span class="t-pt" lang="pt">Serviços profissionais</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3><span class="t-en" lang="en">Example automations</span><span class="t-pt" lang="pt">Exemplos de automação</span></h3>
+            <ul class="plain">
+              <li><span class="t-en" lang="en">Order processing</span><span class="t-pt" lang="pt">Processamento de encomendas</span></li>
+              <li><span class="t-en" lang="en">Invoicing</span><span class="t-pt" lang="pt">Faturação</span></li>
+              <li><span class="t-en" lang="en">Customer support triage</span><span class="t-pt" lang="pt">Triagem de apoio ao cliente</span></li>
+              <li><span class="t-en" lang="en">Reporting</span><span class="t-pt" lang="pt">Relatórios</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="why" aria-labelledby="why-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="why-title"><span class="t-en" lang="en">Why work with me</span><span class="t-pt" lang="pt">Porque trabalhar comigo</span></h2>
+          <p><span class="t-en" lang="en">Plain terms, before any introduction.</span><span class="t-pt" lang="pt">Em termos claros, antes de qualquer apresentação.</span></p>
+        </div>
+        <dl class="trust">
+          <div>
+            <dt><span class="t-en" lang="en">Independent</span><span class="t-pt" lang="pt">Independente</span></dt>
+            <dd><span class="t-en" lang="en">I am not an automation agency. My role is to understand the need and make the introduction.</span><span class="t-pt" lang="pt">Não sou uma agência de automação. O meu papel é perceber a necessidade e fazer a apresentação.</span></dd>
+          </div>
+          <div>
+            <dt><span class="t-en" lang="en">Vetted providers</span><span class="t-pt" lang="pt">Prestadores avaliados</span></dt>
+            <dd><span class="t-en" lang="en">I only introduce agencies I have reviewed for the kind of work they do.</span><span class="t-pt" lang="pt">Só apresento agências que avaliei para o tipo de trabalho que fazem.</span></dd>
+          </div>
+          <div>
+            <dt><span class="t-en" lang="en">Free for the company</span><span class="t-pt" lang="pt">Sem custo para a empresa</span></dt>
+            <dd><span class="t-en" lang="en">The introduction costs the company nothing. There is no search and no comparison to run.</span><span class="t-pt" lang="pt">A apresentação não custa nada à empresa. Não há pesquisa nem comparação para fazer.</span></dd>
+          </div>
+          <div>
+            <dt><span class="t-en" lang="en">Transparent</span><span class="t-pt" lang="pt">Transparente</span></dt>
+            <dd><span class="t-en" lang="en">The provider pays a referral fee. The client never does.</span><span class="t-pt" lang="pt">O prestador paga uma comissão pela referência. O cliente nunca paga.</span></dd>
+          </div>
+          <div>
+            <dt><span class="t-en" lang="en">GDPR-conscious</span><span class="t-pt" lang="pt">Atento ao RGPD</span></dt>
+            <dd><span class="t-en" lang="en">I share only what is needed for a relevant introduction, and only with your agreement.</span><span class="t-pt" lang="pt">Partilho apenas o que for necessário para uma apresentação relevante, e só com o teu acordo.</span></dd>
+          </div>
+          <div>
+            <dt><span class="t-en" lang="en">Based in Portugal</span><span class="t-pt" lang="pt">A partir de Portugal</span></dt>
+            <dd><span class="t-en" lang="en">I work with companies in Portugal and Spain, in Portuguese, English, and Spanish.</span><span class="t-pt" lang="pt">Trabalho com empresas em Portugal e Espanha, em português, inglês e espanhol.</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="contact-title"><span class="t-en" lang="en">Contact</span><span class="t-pt" lang="pt">Contacto</span></h2>
+          <p><span class="t-en" lang="en">Tell me about the process you want to automate. I reply in Portuguese, English, or Spanish.</span><span class="t-pt" lang="pt">Conta-me o processo que queres automatizar. Respondo em português, inglês ou espanhol.</span></p>
+        </div>
+        <address>
+          <a class="email" href="mailto:oliops.info@gmail.com">oliops.info@gmail.com</a>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><span translate="no">Gonçalo Mendes</span> · Portugal · <time datetime="2026">2026</time></p>
+    </div>
+  </footer>
+</body>
+</html>
